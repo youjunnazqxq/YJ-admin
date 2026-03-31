@@ -1,6 +1,6 @@
 // src/types/global.d.ts
 interface ImportMetaEnv {
-  readonly VITE_ROUTE_MODE: "hash" | "history",
+  readonly VITE_ROUTER_MODE: "hash" | "history",
   readonly VITE_GLOB_APP_TITLE:string,
 }
 

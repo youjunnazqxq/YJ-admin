@@ -5,7 +5,7 @@ import { useUserStore} from "@/stores/modules/useUserStore"
 import nProgress from "@/config/nprogress"
 import { LOGIN_URL, ROUTER_WHITE_LIST } from "@/config"
 import { initDynamicRoute} from "@/routers/modules/dynamicRouter"
-const mode = import.meta.env.VITE_ROUTE_MODE;
+const mode = import.meta.env.VITE_ROUTER_MODE;
 
 const routerMode = {
     hash: createWebHashHistory(),
